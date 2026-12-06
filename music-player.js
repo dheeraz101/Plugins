@@ -29,7 +29,7 @@ const STATIONS = [
     genre: 'Chill Hop',
     icon: '🎧',
     sources: [
-      'http://stream.zeno.fm/fyn8eh3h5f8uv'
+      'https://stream.zeno.fm/fyn8eh3h5f8uv'
     ]
   },
   {

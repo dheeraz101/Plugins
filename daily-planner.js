@@ -83,6 +83,7 @@ export function setup(api) {
   }
 
   function showAddModal() {
+    document.querySelectorAll('.dp-modal').forEach(el => el.remove());
     const modal = document.createElement('div');
     modal.className = 'dp-modal';
     modal.innerHTML = `
@@ -120,6 +121,7 @@ export function setup(api) {
 }
 
 export function teardown() {
-  if (currentApi) currentApi.removeCSS(meta.id);
+  document.querySelectorAll('.dp-modal').forEach(el => el.remove());
+  if (currentApi) currentApi.removeCSS();
   currentApi = null;
 }
